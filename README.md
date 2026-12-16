@@ -69,6 +69,8 @@ cd 02_verification_int_4x4/sim/verilator && make regress   # apb, mem, sva + 3 e
 
 ## Third-party code
 
+- `01_design_fp8_8x8/hdl/fp8_mul.sv`, `fp8_add.sv`: the FP8 units are based on
+  [fbrosser/DSP48E1-FP](https://github.com/fbrosser/DSP48E1-FP/tree/master/src).
 - `02_verification_int_4x4/hvl/apb_vip`: APB master VIP adapted from
   [asveske/apb_vip](https://github.com/asveske/apb_vip); the changes are listed
   in `hvl/apb_vip/CHANGES.md`.
